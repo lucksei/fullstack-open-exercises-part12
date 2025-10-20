@@ -18,6 +18,12 @@ The application has /todos crud which requires a MongoDB. Pass connection url wi
 MONGO_URL=mongodb://the_username:the_password@localhost:3456/the_database npm run dev
 ```
 
+Debug with docker compose
+
+```sh
+docker compose exec -it mongo mongosh -u root -p example
+```
+
 # Redis
 
 Pass connection url with env `REDIS_URL`
