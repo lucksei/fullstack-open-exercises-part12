@@ -28,8 +28,18 @@ docker compose exec -it mongo mongosh -u root -p example
 
 Pass connection url with env `REDIS_URL`
 
+```sh
+REDIS_URL=redis://localhost:6379 npm run dev
+```
+
 # Docker
 
 ```sh
 docker build -t todo-express-backend . && docker run --rm --name todo-express-backend -p 3000:3000 todo-express-backend:latest
+```
+
+Run backend in development mode (with both MONGO_URL and REDIS_URL env variables)
+
+```sh
+MONGO_URL=mongodb://the_username:the_password@localhost:3456/the_database REDIS_URL=redis://localhost:6379 npm run dev
 ```

@@ -1,6 +1,9 @@
 const express = require('express');
 const router = express.Router();
 
+// Test redis server
+const redis = require('../redis')
+
 const configs = require('../util/config')
 
 let visits = 0
