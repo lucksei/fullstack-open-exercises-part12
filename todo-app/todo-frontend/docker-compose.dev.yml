@@ -1,5 +1,5 @@
 services:
-  app:
+  todo-frontend:
     build:
       context: .
       dockerfile: dev.Dockerfile
@@ -8,3 +8,6 @@ services:
     ports:
       - 5173:5173
     container_name: hello-front-dev
+  
+  debug_helper:
+    image: busybox
