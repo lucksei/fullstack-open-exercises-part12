@@ -11,3 +11,9 @@ You can build static files for production release with `npm run build`
 ## Environment variables
 
 Use env VITE_BACKEND_URL to set where the backend for this application is
+
+# Docker
+
+```sh
+docker build -t todo-frontend . && docker run --rm --name todo-frontend -p 8080:80 todo-frontend
+```
