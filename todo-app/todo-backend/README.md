@@ -32,6 +32,12 @@ Pass connection url with env `REDIS_URL`
 REDIS_URL=redis://localhost:6379 npm run dev
 ```
 
+Debug with docker compose
+
+```sh
+docker compose exec -it redis redis-cli
+```
+
 # Docker
 
 ```sh
