@@ -1,5 +1,6 @@
 const express = require('express');
 const { Todo } = require('../mongo')
+const { incrementTodos } = require('../util/statistics')
 const router = express.Router();
 
 /* GET todos listing. */
@@ -14,6 +15,9 @@ router.post('/', async (req, res) => {
     text: req.body.text,
     done: false
   })
+  /* TODO: Increment added todos count in redis */
+  await incrementTodos()
+
   res.send(todo);
 });
 
