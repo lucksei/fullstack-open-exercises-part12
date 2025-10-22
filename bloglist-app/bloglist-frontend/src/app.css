@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+h1:not(.no-style) {
+  @apply text-4xl font-semibold  text-slate-800 tracking-wide mb-4 mx-2 pb-2 border-b-2 border-gray-200;
+}
+h2:not(.no-style) {
+  @apply text-3xl font-semibold text-slate-600 mb-4 mx-2 pb-2;
+}
+
+h3:not(.no-style) {
+  @apply text-xl text-slate-600 mb-4;
+}
+
+h4:not(.no-style) {
+  @apply text-lg text-slate-600 mb-4;
+}
+
+p:not(.no-style) {
+  @apply text-slate-800;
+}
+
+label:not(.no-style) {
+  @apply block text-slate-700 text-sm mt-2 after:content-[":"];
+}
+input:not(.no-style) {
+  @apply bg-white focus:border-3 focus:outline-none focus:border-blue-600 border border-gray-300 rounded-md py-2 px-4 block w-3xs appearance-none leading-normal;
+}
+
+button:not(.no-style) {
+  @apply bg-blue-500 hover:bg-blue-700 text-white text-nowrap tracking-wide font-bold pt-0.5 pb-1 px-6 rounded w-max cursor-pointer;
+}
+
+ul:not(.no-style) {
+  @apply relative flex flex-col shadow-sm my-3 border border-slate-200;
+}
+
+li:not(.no-style) {
+  @apply text-slate-800 visited:text-purple-500 flex w-full items-center rounded-md p-3 transition-all hover:bg-slate-100 active:bg-slate-100;
+}
+
+a:not(.no-style) {
+  @apply cursor-pointer underline text-slate-800 visited:text-purple-900;
+}
+
+table:not(.no-style) {
+  @apply shadow-sm my-3 border rounded border-slate-200;
+}
+
+thead tr:not(.no-style) {
+  @apply font-semibold text-slate-800 border-b rounded border-slate-200;
+}
+
+th:not(.no-style) {
+  @apply text-left p-3;
+}
+
+td:not(.no-style) {
+  @apply px-3 py-1;
+}
+
+* *::before *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* .blog {
+  border: solid 1px;
+  border-radius: 5px;
+  padding: 5px;
+  margin-bottom: 3px;
+}
+
+.notification.success {
+  background-color: lightgreen;
+  color: darkgreen;
+  border: solid 3px;
+  border-radius: 2px;
+  padding: 5px;
+  margin: 0 0 15px 0;
+}
+
+.notification.error {
+  background-color: lightcoral;
+  color: brown;
+  border: solid 3px;
+  border-radius: 2px;
+  padding: 5px;
+  margin: 0 0 15px 0;
+} */
