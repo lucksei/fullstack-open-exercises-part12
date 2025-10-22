@@ -2,14 +2,6 @@ import React from 'react';
 import Todo from './Todo';
 
 const TodoList = ({ todos, deleteTodo, completeTodo }) => {
-  const onClickDelete = (todo) => () => {
-    deleteTodo(todo);
-  };
-
-  const onClickComplete = (todo) => () => {
-    completeTodo(todo);
-  };
-
   return (
     <>
       {todos
@@ -17,8 +9,8 @@ const TodoList = ({ todos, deleteTodo, completeTodo }) => {
           <Todo
             key={todo._id}
             todo={todo}
-            deleteTodo={onClickDelete}
-            completeTodo={onClickComplete}
+            deleteTodo={deleteTodo}
+            completeTodo={completeTodo}
           />
         ))
         .reduce((acc, cur) => [...acc, <hr key={`hr-${cur.key}`} />, cur], [])}
