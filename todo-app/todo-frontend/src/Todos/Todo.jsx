@@ -1,11 +1,9 @@
 const Todo = ({ todo, deleteTodo, completeTodo }) => {
   const onClickDelete = (todo) => () => {
-    console.log('delete todo', todo);
     deleteTodo(todo);
   };
 
   const onClickComplete = (todo) => () => {
-    console.log('complete todo', todo);
     completeTodo(todo);
   };
 
