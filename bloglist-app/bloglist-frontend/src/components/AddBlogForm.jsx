@@ -21,7 +21,7 @@ const AddBlogForum = () => {
   };
 
   return (
-    <div className="">
+    <div className="blog-form">
       <h3>Create New</h3>
       <form onSubmit={handleSubmit}>
         <div>

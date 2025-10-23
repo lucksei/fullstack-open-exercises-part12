@@ -10,6 +10,7 @@ import AddBlogForm from './AddBlogForm';
 
 describe('<AddBlogForm />', () => {
   test.only('create new blog with the right details', async () => {
+    // NOTE: This test broke because im updating blogs with redux
     const container = render(
       <Provider store={store}>
         <AddBlogForm />
